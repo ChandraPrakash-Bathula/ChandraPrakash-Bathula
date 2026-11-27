@@ -99,7 +99,7 @@ I also develop interactive tools that make machine learning methods observable a
 
 | Project | Description | Technologies |
 |---|---|---|
-| [WikiSQL Fine-Tuning Laboratory]([https://huggingface.co/chandu1617](https://huggingface.co/ChandraPrakashBathula/wikisql-qwen7b-finetuning-lab)) | Fine-tuning experiments and evaluation of full fine-tuning, LoRA, and QLoRA | PyTorch, Transformers, PEFT, bitsandbytes, SQLite |
+| [WikiSQL Fine-Tuning Laboratory]([https://huggingface.co/ChandraPrakashBathula/wikisql-qwen7b-finetuning-lab]) | Fine-tuning experiments and evaluation of full fine-tuning, LoRA, and QLoRA | PyTorch, Transformers, PEFT, bitsandbytes, SQLite |
 | [CIFAR-10 CNN](https://huggingface.co/chandu1617/CIFAR10-CNN_Model) | Nine-layer convolutional neural network with an interactive inference demo | PyTorch, CNNs, Hugging Face |
 | [CIFAR-10 CNN Demo](https://huggingface.co/spaces/chandu1617/cifar10-cnn-app) | Interactive image classification | PyTorch, Hugging Face Spaces |
 | [Food-101 Classification](https://huggingface.co/chandu1617/Food_101_Classification_ResNet50) | ResNet-50-based, 101-class image classification | PyTorch, ResNet, Computer Vision |
